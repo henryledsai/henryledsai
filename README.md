@@ -4,11 +4,11 @@
 
 **Data Science & AI · VKU · Vietnam**
 
-I work on data pipelines and machine learning applications. At MBA CONS, I built ETL and ELT workflows that brought business data from several teams together. My projects explore how models behave when the data changes, a question has no answer, or a forecast misses a peak.
+I build data pipelines in Python and SQL and evaluate machine learning models. At MBA CONS, I built ETL and ELT workflows that brought business data from several teams together. My projects explore how models behave when the data changes, a question has no answer, or a forecast misses a peak.
 
 I'm open to opportunities in data engineering, analytics and applied AI in Ho Chi Minh City and Da Nang.
 
-[Portfolio](https://henryledsai.github.io/?lang=en) · [Tiếng Việt](https://henryledsai.github.io/) · [CV](https://henryledsai.github.io/CV_LeVanHieu.pdf) · [henryle.ds.ai@gmail.com](mailto:henryle.ds.ai@gmail.com)
+[Portfolio](https://henryledsai.github.io/?lang=en) · [Tiếng Việt](https://henryledsai.github.io/) · [English CV](https://henryledsai.github.io/CV_LeVanHieu.pdf) · [CV tiếng Việt](https://henryledsai.github.io/CV_LeVanHieu_VI.pdf) · [henryle.ds.ai@gmail.com](mailto:henryle.ds.ai@gmail.com)
 
 ## Selected work
 
@@ -20,12 +20,16 @@ I'm open to opportunities in data engineering, analytics and applied AI in Ho Ch
 
 | Project | Question | Explore |
 | --- | --- | --- |
-| [BikeCast](https://github.com/henryledsai/BikeCast) | When does a day-ahead rental forecast miss peak demand? | [Demo](https://henryledsai.github.io/BikeCast/) · [Notebook](https://github.com/henryledsai/BikeCast/blob/main/notebooks/study.ipynb) |
-| [VietEvidence](https://github.com/henryledsai/VietEvidence) | When should a Vietnamese search system decline to answer? | [Demo](https://henryledsai.github.io/VietEvidence/) · [Notebook](https://github.com/henryledsai/VietEvidence/blob/main/notebooks/study.ipynb) |
-| [RetailFlow](https://github.com/henryledsai/RetailFlow) | How do returns and adjustments affect revenue across 541,909 rows? | [Demo](https://henryledsai.github.io/RetailFlow/) · [SQL](https://github.com/henryledsai/RetailFlow/blob/main/sql/mart.sql) |
-| [SignalWatch](https://github.com/henryledsai/SignalWatch) | How quickly do three detectors flag unusual taxi demand? | [Demo](https://henryledsai.github.io/SignalWatch/) · [Notebook](https://github.com/henryledsai/SignalWatch/blob/main/notebooks/study.ipynb) |
-| [ReelLab](https://github.com/henryledsai/ReelLab) | How often does repeated testing produce false positives in simulation? | [Demo](https://henryledsai.github.io/ReelLab/) · [Notebook](https://github.com/henryledsai/ReelLab/blob/main/notebooks/study.ipynb) |
-| [MixLab](https://github.com/henryledsai/MixLab) | How well does a strength model generalize to unseen concrete mixes? | [Demo](https://henryledsai.github.io/MixLab/) |
+| [BikeCast](https://github.com/henryledsai/BikeCast) | When does a day-ahead rental forecast miss peak demand? | [Demo](https://henryledsai.github.io/BikeCast/?lang=en) · [Notebook](https://github.com/henryledsai/BikeCast/blob/main/notebooks/study.ipynb) |
+| [VietEvidence](https://github.com/henryledsai/VietEvidence) | When should a Vietnamese search system decline to answer? | [Demo](https://henryledsai.github.io/VietEvidence/?lang=en) · [Notebook](https://github.com/henryledsai/VietEvidence/blob/main/notebooks/study.ipynb) |
+| [RetailFlow](https://github.com/henryledsai/RetailFlow) | How do returns and adjustments affect revenue across 541,909 rows? | [Demo](https://henryledsai.github.io/RetailFlow/?lang=en) · [SQL](https://github.com/henryledsai/RetailFlow/blob/main/sql/mart.sql) |
+| [SignalWatch](https://github.com/henryledsai/SignalWatch) | How quickly do three detectors flag unusual taxi demand? | [Demo](https://henryledsai.github.io/SignalWatch/?lang=en) · [Notebook](https://github.com/henryledsai/SignalWatch/blob/main/notebooks/study.ipynb) |
+| [ReelLab](https://github.com/henryledsai/ReelLab) | How often does repeated testing produce false positives in simulation? | [Demo](https://henryledsai.github.io/ReelLab/?lang=en) · [Notebook](https://github.com/henryledsai/ReelLab/blob/main/notebooks/study.ipynb) |
+| [MixLab](https://github.com/henryledsai/MixLab) | How well does a strength model generalize to unseen concrete mixes? | [Demo](https://henryledsai.github.io/MixLab/?lang=en) |
+
+## More projects
+
+[Banking data pipeline](https://github.com/henryledsai/Attack-Evaluation-Agent) · [Android music player](https://github.com/henryledsai/Music-app-by-Kotlin) · [SQLite storefront](https://github.com/henryledsai/Full-stack-E-commerce-Website)
 
 ## Technical skills
 
@@ -37,7 +41,7 @@ I'm open to opportunities in data engineering, analytics and applied AI in Ho Ch
 ## Background
 
 **Vietnam–Korea University of Information and Communications Technology (VKU)**  
-Data Science and Artificial Intelligence · Expected graduation in May 2027
+Data Science and Artificial Intelligence · Engineering program · Oct 2022 – May 2027
 
 | Period | Experience |
 | --- | --- |
