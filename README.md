@@ -4,16 +4,23 @@
 
 **Data Science & AI · VKU · Vietnam**
 
-I build data pipelines in Python and SQL and evaluate machine learning models. At MBA CONS, I built ETL and ELT workflows that brought business data from several teams together. My projects explore how models behave when the data changes, a question has no answer, or a forecast misses a peak.
+I build data pipelines in Python and SQL and study what machine learning models can infer from shared data. At MBA CONS, I integrated data from multiple teams and built quality checks into ETL and ELT workflows.
 
 I'm open to opportunities in data engineering, analytics and applied AI in Ho Chi Minh City and Da Nang.
 
 [Portfolio](https://henryledsai.github.io/?lang=en) · [Tiếng Việt](https://henryledsai.github.io/) · [English CV](https://henryledsai.github.io/CV_LeVanHieu.pdf) · [CV tiếng Việt](https://henryledsai.github.io/CV_LeVanHieu_VI.pdf) · [henryle.ds.ai@gmail.com](mailto:henryle.ds.ai@gmail.com)
 
+## Featured research · BankPrivacy Lab
+
+[![BankPrivacy Lab. Geographic inference AUC fell in all 15 paired HGB folds.](https://henryledsai.github.io/assets/bankprivacy/cover.png)](https://henryledsai.github.io/research/bankprivacy/?lang=en)
+
+**What can a model infer after sensitive fields are removed?** I evaluated six attributes across 360 benchmark configurations using 80,000 synthetic banking records. Removing six fields reduced geographic inference AUC in all 30 paired internal comparisons. In a separate test, a model could still distinguish two balance groups with 0.935 ROC-AUC after I hid both the balance and its related ratio.
+
+[Read the study](https://henryledsai.github.io/research/bankprivacy/?lang=en) · [Tiếng Việt](https://henryledsai.github.io/research/bankprivacy/) · [Dashboard](https://henryledsai.github.io/fjcai-banking-privacy-recovery/) · [Code and evidence](https://github.com/henryledsai/fjcai-banking-privacy-recovery)
+
 ## Selected work
 
 - **[Vietnamese hotel recommendations](https://github.com/henryledsai/DaNangHotel_Recomment)** — Compared four classifiers for a Da Nang hotel search app. The SVM classified 175 of 200 test examples correctly.
-- **[Banking data privacy](https://github.com/henryledsai/bank_privacy_project_V2)** — Evaluated privacy leakage and churn prediction on synthetic records. At a threshold of 0.29, the model reached 89.76% recall and 36.42% precision.
 - **[Image restoration](https://github.com/henryledsai/Live_DeepLearning_Gr3)** — Trained a residual CNN to restore degraded images and connected inference to a Gradio interface.
 
 ## Interactive studies
@@ -29,12 +36,12 @@ I'm open to opportunities in data engineering, analytics and applied AI in Ho Ch
 
 ## More projects
 
-[Banking data pipeline](https://github.com/henryledsai/Attack-Evaluation-Agent) · [Android music player](https://github.com/henryledsai/Music-app-by-Kotlin) · [SQLite storefront](https://github.com/henryledsai/Full-stack-E-commerce-Website)
+[Churn prediction](https://github.com/henryledsai/bank_privacy_project_V2) · [Banking data pipeline](https://github.com/henryledsai/Attack-Evaluation-Agent) · [Android music player](https://github.com/henryledsai/Music-app-by-Kotlin) · [SQLite storefront](https://github.com/henryledsai/Full-stack-E-commerce-Website)
 
 ## Technical skills
 
 - **Data engineering** — Python, SQL, PostgreSQL, DuckDB, pandas, NumPy, ETL/ELT and data validation
-- **Machine learning** — scikit-learn, XGBoost, TensorFlow/Keras, PyTorch, forecasting and model evaluation
+- **Machine learning** — scikit-learn, XGBoost, TensorFlow/Keras, PyTorch, forecasting, model evaluation and paired bootstrap intervals
 - **Language and vision** — Vietnamese NLP, Hugging Face Transformers, LLMs, multi-agent systems and CNNs
 - **Applications** — FastAPI, Streamlit, Gradio, Jupyter and Git
 
